@@ -1,0 +1,3 @@
+/home/angleformation/Documents/cpu/build/CMakeFiles/cpu_emu.dir
+/home/angleformation/Documents/cpu/build/CMakeFiles/edit_cache.dir
+/home/angleformation/Documents/cpu/build/CMakeFiles/rebuild_cache.dir

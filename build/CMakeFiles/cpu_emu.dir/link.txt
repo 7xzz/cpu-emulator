@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/cpu_emu.dir/link.d CMakeFiles/cpu_emu.dir/src/main.c.o CMakeFiles/cpu_emu.dir/src/cpu.c.o CMakeFiles/cpu_emu.dir/src/mem.c.o CMakeFiles/cpu_emu.dir/src/clock.c.o CMakeFiles/cpu_emu.dir/src/asmb.c.o -o cpu_emu

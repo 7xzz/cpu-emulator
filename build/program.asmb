@@ -1,0 +1,2 @@
+LDA_IM 0x42
+STA_ZP 0xFC

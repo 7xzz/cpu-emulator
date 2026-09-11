@@ -1,0 +1,3 @@
+C:/Users/Achraf/Documents/Projects/C/CPU_EmulatorV2/build/CMakeFiles/cpu-emulatorV2.dir
+C:/Users/Achraf/Documents/Projects/C/CPU_EmulatorV2/build/CMakeFiles/edit_cache.dir
+C:/Users/Achraf/Documents/Projects/C/CPU_EmulatorV2/build/CMakeFiles/rebuild_cache.dir
